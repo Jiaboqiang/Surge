@@ -1,6 +1,10 @@
+# NyaEmby
+DOMAIN-SUFFIX,bangumi.ca
+
 # HK-BEUP
 
 DOMAIN-SUFFIX,beupisp.com
 
 # UHD
 DOMAIN-SUFFIX,v1.uhdnow.com
+DOMAIN-SUFFIX,smart.uhdnow.com
