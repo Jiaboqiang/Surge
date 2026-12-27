@@ -6,5 +6,6 @@ DOMAIN-SUFFIX,bangumi.ca
 DOMAIN-SUFFIX,beupisp.com
 
 # UHD
-DOMAIN-SUFFIX,uhdnow.online
-DOMAIN-SUFFIX,uhdnow.com
+DOMAIN-SUFFIX,v1.uhdnow.com
+DOMAIN-SUFFIX,smart.uhdnow.com
+DOMAIN-SUFFIX,china-vod5.uhdnow.online
